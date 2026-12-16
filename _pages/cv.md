@@ -19,7 +19,8 @@ Education
 
 Work experience
 ======
-* 10/2024-: Researcher at the Planck Institute For Informatics
+* 12/2026-: Senior Researcher at th eMax Planck Institute For Informatics
+* 10/2024-12/2026: PostDoc at the Max Planck Institute For Informatics
 * 07/2019–06/2024: Research associate at Technical University of Munich
 * 07/2016–10/2016: Working student at Rohde & Schwarz
 * 04/2016–06/2016: Internship at Rohde & Schwarz
