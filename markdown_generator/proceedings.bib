@@ -361,4 +361,18 @@ replicate DNS using a few prefixes, highlighting distinct strategies
 between CDNs and DNS operators.}
 }
 
+@inproceedings{memarian2026sleeptight,
+  author = {Memarian, Mohsen and Kassler, Andreas and Sp{\"a}th, Johannes and Kempf, Marcel and Lachnit, Stefan and Zirngibl, Johannes and Carle, Georg},
+  booktitle = {International Workshop on Emerging Trade-offs in Networking: Sovereignty, Security, reSilience, and Sustainability (4S-Net)},
+  title = {{Sleep Tight, QUIC Fast: Energy-Efficient QUIC with DPDK}},
+  year = {2026},
+  month = oct,
+  day = {26},
+  doi = {10.23919/CNSM71600.2026.11814645},
+  file = {memarian2026sleeptight.pdf},
+  homepage = {https://github.com/Meamarian/GreenQUIC-Plus},
+  abstract = {High-performance QUIC implementations increasingly use kernel-bypass frameworks such as DPDK to achieve high packet-processing rates. However, continuous polling keeps CPU cores active even when processing demand is low, reducing energy proportionality. We present GreenQUIC, a powermanagement mechanism for DPDK-based QUIC that adapts CPU frequency and polling behavior to datapath demand, and GreenQUIC+, a cross-layer extension that additionally incorporates QUIC and application
+      state to preserve transport responsiveness. We implement both mechanisms in DPDK-based MsQuic and evaluate them using repeated QUIC transfers. GreenQUIC+ reduces combined client and server power consumption by up to 38.3% while increasing goodput by 11.5% compared with continuously polling MsQuic-DPDK. It further achieves goodput within 0.5% of MsQuic over Linux while reducing transfer power by 6.7%. These results show that transport-aware power management can reduce the energy cost of
+          DPDK polling without sacrificing QUIC performance.}
+}
 

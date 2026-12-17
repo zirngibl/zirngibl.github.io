@@ -1,0 +1,11 @@
+---
+title: "Sleep Tight, QUIC Fast: Energy-Efficient QUIC with DPDK"
+collection: publications
+permalink: /publication/2026-10-26-Sleep-Tight-QUIC-Fast-Energy-Efficient-QUIC-with-DPDK
+date: 2026-10-26
+venue: 'International Workshop on Emerging Trade-offs in Networking: Sovereignty, Security, reSilience, and Sustainability (4S-Net)'
+citation: 'Mohsen Memarian, Andreas Kassler, Johannes Späth, Marcel Kempf, Stefan Lachnit, <b>Johannes Zirngibl</b>, Georg Carle, &quot;Sleep Tight, QUIC Fast: Energy-Efficient QUIC with DPDK.&quot; International Workshop on Emerging Trade-offs in Networking: Sovereignty, Security, reSilience, and Sustainability (4S-Net), 2026.'
+authors: 'Mohsen Memarian, Andreas Kassler, Johannes Späth, Marcel Kempf, Stefan Lachnit, <b>Johannes Zirngibl</b>, Georg Carle'
+abstract: "High-performance QUIC implementations increasingly use kernel-bypass frameworks such as DPDK to achieve high packet-processing rates. However, continuous polling keeps CPU cores active even when processing demand is low, reducing energy proportionality. We present GreenQUIC, a powermanagement mechanism for DPDK-based QUIC that adapts CPU frequency and polling behavior to datapath demand, and GreenQUIC+, a cross-layer extension that additionally incorporates QUIC and application state to preserve transport responsiveness. We implement both mechanisms in DPDK-based MsQuic and evaluate them using repeated QUIC transfers. GreenQUIC+ reduces combined client and server power consumption by up to 38.3% while increasing goodput by 11.5% compared with continuously polling MsQuic-DPDK. It further achieves goodput within 0.5% of MsQuic over Linux while reducing transfer power by 6.7%. These results show that transport-aware power management can reduce the energy cost of DPDK polling without sacrificing QUIC performance."
+---
+[<i class="ai ai-google-scholar"></i>](https://scholar.google.com/scholar?q=Sleep+Tight,+QUIC+Fast:+Energy+Efficient+QUIC+with+DPDK){: .btn--research-inverse} [Bib](/bibentries/memarian2026sleeptight.bib){: .btn--research-inverse} [<i class="fas fa-file-pdf"></i>](/files/memarian2026sleeptight.pdf){: .btn--research-inverse} [Homepage](https://github.com/Meamarian/GreenQUIC-Plus){: .btn--research}
